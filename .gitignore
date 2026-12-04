@@ -1,0 +1,5 @@
+# pas de binaires dans le repo
+hiro
+*.bin
+*.out
+a.out
