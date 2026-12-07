@@ -36,7 +36,7 @@ No binaries are committed (see .gitignore) — required by the subject.
 | level04 | done   | m4 template injection (syscmd), writable template     |
 | level05 | done   | Overwrote a WASM module run by wasmtime --dir=/        |
 | level06 | done   | Perl regex code execution via use re 'eval' + config  |
-| level07 | todo   | -                                                     |
+| level07 | done   | Python jail escape via object introspection           |
 | level08 | todo   | -                                                     |
 | level09 | todo   | -                                                     |
 | level10 | todo   | Boss fight                                            |
