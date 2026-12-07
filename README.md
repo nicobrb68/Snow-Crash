@@ -21,7 +21,7 @@ Entry credentials: level00 / level00.
 
     levelNN/
     |-- flag          # the recovered flag
-    \-- resources/    # notes, scripts, explanation of the exploit
+    \-- resources/    # notes, commands, security lesson per level
 
 No binaries are committed (see .gitignore) — required by the subject.
 
@@ -30,11 +30,11 @@ No binaries are committed (see .gitignore) — required by the subject.
 | Level   | Status | Technique                                             |
 |---------|--------|-------------------------------------------------------|
 | level00 | done   | Flag hardcoded in a group-readable binary (strings)   |
-| level01 | todo   | -                                                     |
-| level02 | todo   | -                                                     |
-| level03 | todo   | -                                                     |
-| level04 | todo   | -                                                     |
-| level05 | todo   | -                                                     |
+| level01 | done   | Secret leaked in process command-line arguments       |
+| level02 | done   | Secret written to a world-readable temp file          |
+| level03 | done   | CMake include() injection via a writable workspace    |
+| level04 | done   | m4 template injection (syscmd), writable template     |
+| level05 | done   | Overwrote a WASM module run by wasmtime --dir=/        |
 | level06 | todo   | -                                                     |
 | level07 | todo   | -                                                     |
 | level08 | todo   | -                                                     |
