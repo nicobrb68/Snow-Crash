@@ -19,12 +19,12 @@ strings /opt/snowcrash/level09/da5id
 ssh level10@localhost -p 4242
 
 ## Notes
-- There is a format/policy pre-check; only tokens passing it reach the per-byte
-  comparison (observed: only correct prefixes got to "checking byte N").
-- The real token "Iheartpwnage" was hardcoded and recovered with strings.
-- Even without it, the validator leaks progress ("rejected at byte N"), enabling a
-  byte-at-a-time oracle: brute-force one byte at a time (256 * length) instead of
-  the whole keyspace.
+- The real token "Iheartpwnage" is hardcoded in the binary and recovered with strings.
+- There is a policy pre-check on the first ~4 bytes, validated as a block with NO
+  positional feedback (observed: only correct 4-byte prefixes reach "checking byte N").
+- The per-byte leak ("rejected at byte N") only helps AFTER that prefix, so it can't
+  peel off the first bytes -> the oracle alone is not a practical full break here.
+  The intended/clean solution is reading the hardcoded token via strings.
 
 ## Security lesson
 Never hardcode a secret/token in a binary (strings reveals it). And never leak how
