@@ -38,7 +38,7 @@ No binaries are committed (see .gitignore) — required by the subject.
 | level06 | done   | Perl regex code execution via use re 'eval' + config  |
 | level07 | done   | Python jail escape via object introspection           |
 | level08 | done   | Broken auth check (state >= AUTH) on socket daemon    |
-| level09 | todo   | -                                                     |
+| level09 | done   | Hardcoded token via strings (+ byte-by-byte oracle)   |
 | level10 | todo   | Boss fight                                            |
 | bonus01 | todo   | -                                                     |
 | bonus02 | todo   | -                                                     |
