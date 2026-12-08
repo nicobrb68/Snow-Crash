@@ -37,7 +37,7 @@ No binaries are committed (see .gitignore) — required by the subject.
 | level05 | done   | Overwrote a WASM module run by wasmtime --dir=/        |
 | level06 | done   | Perl regex code execution via use re 'eval' + config  |
 | level07 | done   | Python jail escape via object introspection           |
-| level08 | todo   | -                                                     |
+| level08 | done   | Broken auth check (state >= AUTH) on socket daemon    |
 | level09 | todo   | -                                                     |
 | level10 | todo   | Boss fight                                            |
 | bonus01 | todo   | -                                                     |
