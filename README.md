@@ -39,7 +39,7 @@ No binaries are committed (see .gitignore) — required by the subject.
 | level07 | done   | Python jail escape via object introspection           |
 | level08 | done   | Broken auth check (state >= AUTH) on socket daemon    |
 | level09 | done   | Hardcoded token via strings (+ byte-by-byte oracle)   |
-| level10 | todo   | Boss fight                                            |
+| level10 | done   | Command injection via WASM->QuickJS pipeline (boss)   |
 | bonus01 | todo   | -                                                     |
 | bonus02 | todo   | -                                                     |
 | bonus03 | todo   | -                                                     |
@@ -48,5 +48,5 @@ No binaries are committed (see .gitignore) — required by the subject.
 
 ## Note
 
-Every exploit must be fully explainable during the peer-evaluation.
-Each resources/ folder documents the reasoning, not just the result.
+Mandatory part complete (level00 -> level10). Every exploit is explainable at the
+peer-evaluation; each resources/ folder documents the reasoning, not just the result.
