@@ -15,7 +15,9 @@ Two chained bugs: **unprivileged-controlled input** + **command injection**.
 ## Files in this folder
 - `find_signature.py` — computes the FNV-1a signature `validate.js` demands and
   brute-forces the filler `N` so the signature starts with an accepted prefix.
-  (The WASM payload below is short, so it stays inline in this file.)
+- `enzo.wat` — the WASI module we compile over the writable `enzo.wasm`; it prints
+  our forged token to stdout. (Also shown inline below. It's a reconstruction —
+  recompile it on the VM.)
 
 ## Recon — how the pipeline fits together
 ```sh

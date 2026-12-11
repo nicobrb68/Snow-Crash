@@ -27,7 +27,8 @@ template file is writable by group babel (our group), so we can inject a macro
 call that m4 will run — with flag04's privileges.
 
 ## Exploit
-Back up the template, then append a `syscmd()` that copies the flag:
+Back up the template, then append a `syscmd()` that copies the flag
+(the injected macro is also saved as `inject.m4` in this folder):
 ```sh
 cp /var/lib/babel/templates/template.m4 /tmp/template.m4.orig
 

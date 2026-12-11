@@ -34,7 +34,8 @@ request is accepted after only the HELLO handshake — **skipping the password**
 check entirely. Classic "`>=` a lower privilege" authorization bug.
 
 ## Exploit
-Connect, send HELLO (magic `0xDEAD`) to reach AUTH, then send ADMIN:
+Connect, send HELLO (magic `0xDEAD`) to reach AUTH, then send ADMIN
+(this is `pwn08.py` in this folder):
 ```python
 import socket
 

@@ -31,7 +31,8 @@ Together, we get arbitrary file access as flag05.
 ## Exploit
 Write a WASI module that reads `/home/flag05/.flag` and writes it to a
 world-readable file, then compile it **over** the writable `.wasm` with `wat2wasm`
-(from wabt, present on the VM):
+(from wabt, present on the VM). The module is also saved as `payload.wat` in this
+folder:
 ```sh
 : > /tmp/flag05.txt && chmod 666 /tmp/flag05.txt
 cat > /tmp/payload.wat << 'PAYLOAD'
